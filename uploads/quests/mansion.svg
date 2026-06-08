@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="moon-bg" cx="0.7" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#5a4878"/>
+      <stop offset="1" stop-color="#1c1428"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#moon-bg)"/>
+  <!-- Луна -->
+  <circle cx="290" cy="65" r="28" fill="#f5e9c4" opacity="0.95"/>
+  <circle cx="295" cy="60" r="28" fill="url(#moon-bg)" opacity="0.6"/>
+  <!-- Голые деревья -->
+  <g stroke="#0d0815" stroke-width="2" fill="none" stroke-linecap="round">
+    <line x1="30" y1="220" x2="30" y2="130"/>
+    <line x1="30" y1="160" x2="15" y2="140"/>
+    <line x1="30" y1="160" x2="50" y2="135"/>
+    <line x1="30" y1="140" x2="20" y2="120"/>
+    <line x1="30" y1="140" x2="45" y2="125"/>
+  </g>
+  <g stroke="#0d0815" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <line x1="365" y1="220" x2="365" y2="140"/>
+    <line x1="365" y1="165" x2="380" y2="148"/>
+    <line x1="365" y1="165" x2="350" y2="145"/>
+    <line x1="365" y1="150" x2="375" y2="135"/>
+  </g>
+  <!-- Холм -->
+  <ellipse cx="200" cy="260" rx="280" ry="50" fill="#1a0f24"/>
+  <!-- Дом -->
+  <!-- Основа -->
+  <rect x="140" y="135" width="120" height="85" fill="#2a1e3a"/>
+  <!-- Крыша -->
+  <polygon points="135,135 200,80 265,135" fill="#1c1226"/>
+  <!-- Башенка -->
+  <rect x="245" y="105" width="20" height="30" fill="#2a1e3a"/>
+  <polygon points="243,105 255,82 267,105" fill="#1c1226"/>
+  <!-- Окна светятся -->
+  <rect x="155" y="155" width="14" height="20" fill="#ffc966" opacity="0.85"/>
+  <rect x="155" y="155" width="14" height="2" fill="#1c1226"/>
+  <rect x="161" y="155" width="2" height="20" fill="#1c1226"/>
+  <rect x="190" y="155" width="14" height="20" fill="#1c1226"/>
+  <rect x="190" y="155" width="14" height="2" fill="#3a2a4a"/>
+  <rect x="225" y="155" width="14" height="20" fill="#ffc966" opacity="0.95"/>
+  <rect x="225" y="155" width="14" height="2" fill="#1c1226"/>
+  <rect x="231" y="155" width="2" height="20" fill="#1c1226"/>
+  <!-- Окно в башне -->
+  <rect x="251" y="115" width="8" height="12" fill="#1c1226"/>
+  <!-- Дверь -->
+  <rect x="190" y="190" width="20" height="30" fill="#0d0815"/>
+  <circle cx="206" cy="206" r="1" fill="#c8a456"/>
+  <!-- Туман у основания -->
+  <ellipse cx="100" cy="225" rx="100" ry="10" fill="#5a4878" opacity="0.4"/>
+  <ellipse cx="300" cy="230" rx="120" ry="10" fill="#5a4878" opacity="0.4"/>
+  <ellipse cx="200" cy="235" rx="200" ry="8" fill="#5a4878" opacity="0.3"/>
+  <!-- Летучая мышь силуэт -->
+  <path d="M100,50 Q105,45 110,50 Q115,45 120,50 Q117,55 115,53 Q113,57 110,55 Q107,57 105,53 Q103,55 100,50 Z" fill="#0d0815"/>
+</svg>

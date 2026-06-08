@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky-pr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5a83b"/>
+      <stop offset="1" stop-color="#ffd591"/>
+    </linearGradient>
+    <linearGradient id="sand-pr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d99a4a"/>
+      <stop offset="1" stop-color="#a87432"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#sky-pr)"/>
+  <!-- Солнце -->
+  <circle cx="320" cy="80" r="38" fill="#ffec99"/>
+  <circle cx="320" cy="80" r="50" fill="#ffec99" opacity="0.3"/>
+  <!-- Дальние пирамиды -->
+  <polygon points="20,180 90,90 160,180" fill="#c08443" opacity="0.6"/>
+  <polygon points="140,180 200,110 260,180" fill="#b87639" opacity="0.7"/>
+  <!-- Основная большая пирамида -->
+  <polygon points="170,180 270,50 370,180" fill="#a86b2e"/>
+  <!-- Тень -->
+  <polygon points="270,50 370,180 270,180" fill="#7a4a1e"/>
+  <!-- Песок -->
+  <rect y="180" width="400" height="70" fill="url(#sand-pr)"/>
+  <!-- Барханы -->
+  <path d="M0,210 Q100,195 200,210 T400,210 L400,250 L0,250 Z" fill="#8a5e2a" opacity="0.4"/>
+  <!-- Сфинкс силуэт слева -->
+  <ellipse cx="70" cy="200" rx="25" ry="8" fill="#7a4a1e"/>
+  <rect x="65" y="180" width="20" height="20" fill="#7a4a1e"/>
+  <polygon points="60,182 75,170 90,182" fill="#7a4a1e"/>
+</svg>

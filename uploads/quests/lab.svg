@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="lab-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a4a52"/>
+      <stop offset="1" stop-color="#1c2528"/>
+    </linearGradient>
+    <linearGradient id="flask-1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9bd97b" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#5cb85c"/>
+    </linearGradient>
+    <linearGradient id="flask-2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff9b8a" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#e54a3a"/>
+    </linearGradient>
+    <linearGradient id="flask-3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a3d5ff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#3a8fd9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#lab-bg)"/>
+  <!-- Полка -->
+  <rect y="195" width="400" height="6" fill="#2a3438"/>
+  <rect y="201" width="400" height="3" fill="#0d1416"/>
+  <!-- Большая колба (Эрленмейер) слева -->
+  <polygon points="60,140 80,140 95,195 45,195" fill="rgba(255,255,255,0.08)" stroke="#d0d8e0" stroke-width="1.5"/>
+  <polygon points="60,140 80,140 92,185 48,185" fill="url(#flask-1)"/>
+  <rect x="58" y="125" width="24" height="18" fill="rgba(255,255,255,0.08)" stroke="#d0d8e0" stroke-width="1.5"/>
+  <!-- Пузырьки -->
+  <circle cx="65" cy="170" r="2" fill="#fff" opacity="0.5"/>
+  <circle cx="78" cy="160" r="1.5" fill="#fff" opacity="0.5"/>
+  <circle cx="70" cy="155" r="1" fill="#fff" opacity="0.4"/>
+  <!-- Колба круглая в центре с подставкой -->
+  <circle cx="200" cy="160" r="32" fill="rgba(255,255,255,0.08)" stroke="#d0d8e0" stroke-width="1.5"/>
+  <path d="M170,160 a30,30 0 0,0 60,0 a30,30 0 0,0 -60,0 Z M175,160 a25,25 0 0,1 50,0 z" fill="url(#flask-2)"/>
+  <rect x="195" y="125" width="10" height="15" fill="rgba(255,255,255,0.08)" stroke="#d0d8e0" stroke-width="1.5"/>
+  <!-- Подставка -->
+  <line x1="175" y1="195" x2="175" y2="155" stroke="#888" stroke-width="2"/>
+  <line x1="172" y1="195" x2="178" y2="195" stroke="#888" stroke-width="3"/>
+  <path d="M175,160 Q165,160 165,150" stroke="#888" stroke-width="2" fill="none"/>
+  <!-- Газ -->
+  <ellipse cx="200" cy="125" rx="6" ry="3" fill="#ff9b8a" opacity="0.5"/>
+  <ellipse cx="195" cy="115" rx="5" ry="2.5" fill="#ff9b8a" opacity="0.4"/>
+  <ellipse cx="205" cy="105" rx="4" ry="2" fill="#ff9b8a" opacity="0.3"/>
+  <!-- Пробирка справа -->
+  <rect x="305" y="135" width="16" height="60" rx="2" fill="rgba(255,255,255,0.08)" stroke="#d0d8e0" stroke-width="1.5"/>
+  <rect x="307" y="160" width="12" height="33" fill="url(#flask-3)"/>
+  <!-- Штатив для пробирки -->
+  <rect x="285" y="190" width="55" height="5" fill="#888"/>
+  <circle cx="313" cy="143" r="3" fill="none" stroke="#888" stroke-width="1.5"/>
+  <!-- Молекулы (схема) сверху -->
+  <circle cx="100" cy="50" r="6" fill="#5dc4ff" opacity="0.7"/>
+  <circle cx="120" cy="60" r="4" fill="#ff9b8a" opacity="0.7"/>
+  <circle cx="135" cy="48" r="5" fill="#9bd97b" opacity="0.7"/>
+  <line x1="100" y1="50" x2="120" y2="60" stroke="#fff" stroke-width="1" opacity="0.5"/>
+  <line x1="120" y1="60" x2="135" y2="48" stroke="#fff" stroke-width="1" opacity="0.5"/>
+  <circle cx="300" cy="55" r="5" fill="#ff9b8a" opacity="0.7"/>
+  <circle cx="320" cy="48" r="6" fill="#5dc4ff" opacity="0.7"/>
+  <line x1="300" y1="55" x2="320" y2="48" stroke="#fff" stroke-width="1" opacity="0.5"/>
+</svg>
